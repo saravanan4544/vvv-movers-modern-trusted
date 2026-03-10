@@ -86,7 +86,7 @@ const Contact = () => {
                   <h3 className="font-heading font-bold text-sm uppercase tracking-widest text-muted-foreground mb-3">
                     {method.label}
                   </h3>
-                  <p className="font-heading font-bold text-lg text-foreground mb-2 break-all">
+                  <p className={`font-heading font-bold text-lg text-foreground mb-2 ${method.label === "Email" ? "whitespace-nowrap" : ""}`}>
                     {method.value}
                   </p>
                   <p className="font-body text-sm text-muted-foreground">{method.desc}</p>

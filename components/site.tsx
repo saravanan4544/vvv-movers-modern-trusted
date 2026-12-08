@@ -10,7 +10,6 @@ export function Header() {
   const closeMenu = () => setOpen(false);
 
   return <header>
-    <div className="topbar"><div className="container"><div className="info"><a href="tel:+919092438897">☎ +91 90924 38897</a><a href="mailto:vvvpackersandmovers@gmail.com">✉ vvvpackersandmovers@gmail.com</a></div><span className="address">Madurai, Tamil Nadu</span></div></div>
     <nav className="navbar container">
       <Link className="brand" href="/"><img src="/vvv-packers-logo.jpeg" alt="VVV Packers and Movers logo"/><span><b>VVV</b><span>PACKERS &amp; MOVERS</span></span></Link>
       <div className={`navlinks ${open ? "open" : ""}`}>

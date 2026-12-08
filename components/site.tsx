@@ -301,6 +301,8 @@ export function CTA() {
             <Link href="/locations/tamil-nadu/madurai"><strong>Packers and movers near me</strong><span>Explore Madurai locations and nearby moving support.</span></Link>
             <Link href="/madurai-moving-services/house-shifting"><strong>House shifting in Madurai</strong><span>Discuss packing, loading, transport and unloading.</span></Link>
             <Link href="/services"><strong>Packer and mover near me</strong><span>View local, intercity and commercial moving services.</span></Link>
+            <Link href="/best-packers-movers-madurai"><strong>Packer and mover in Madurai</strong><span>Find practical household and office relocation support.</span></Link>
+            <Link href="/locations/tamil-nadu/madurai/kochadai"><strong>Packers and mover Kochadai</strong><span>Explore moving support from Kochadai, Madurai.</span></Link>
           </div>
         </div>
       </section>

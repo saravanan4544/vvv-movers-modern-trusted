@@ -294,15 +294,15 @@ export function CTA() {
           <div className="section-intro">
             <div className="eyebrow">Popular moving searches</div>
             <h2>Packers and movers in Madurai for every type of move.</h2>
-            <p>Searching for the best packers and movers in Madurai, a packer and mover near me, or house shifting support? Explore the service most relevant to your move and request a free quote when you are ready.</p>
+            <p>Searching for the best packers and mover in Madurai, a packer and mover in Madurai, a packers and mover in Kochadai, or house shifting support? Explore the service most relevant to your move and request a free quote when you are ready.</p>
           </div>
           <div className="search-links-grid">
-            <Link href="/best-packers-movers-madurai"><strong>Best packers and movers in Madurai</strong><span>Plan your household, apartment or office relocation.</span></Link>
+            <Link href="/best-packers-movers-madurai"><strong>Best packers and mover in Madurai</strong><span>Plan your household, apartment or office relocation.</span></Link>
             <Link href="/locations/tamil-nadu/madurai"><strong>Packers and movers near me</strong><span>Explore Madurai locations and nearby moving support.</span></Link>
             <Link href="/madurai-moving-services/house-shifting"><strong>House shifting in Madurai</strong><span>Discuss packing, loading, transport and unloading.</span></Link>
             <Link href="/services"><strong>Packer and mover near me</strong><span>View local, intercity and commercial moving services.</span></Link>
             <Link href="/best-packers-movers-madurai"><strong>Packer and mover in Madurai</strong><span>Find practical household and office relocation support.</span></Link>
-            <Link href="/locations/tamil-nadu/madurai/kochadai"><strong>Packers and mover Kochadai</strong><span>Explore moving support from Kochadai, Madurai.</span></Link>
+            <Link href="/locations/tamil-nadu/madurai/kochadai"><strong>Packers and mover in Kochadai</strong><span>Explore moving support from Kochadai, Madurai.</span></Link>
           </div>
         </div>
       </section>

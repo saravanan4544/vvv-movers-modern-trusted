@@ -4,8 +4,8 @@ import { CTA, Footer, Header } from "../../../components/site";
 
 export const metadata: Metadata = {
   title:"Kochadai Packers and Movers, Madurai",
-  description:"VVV Packers and Movers provides house shifting, apartment relocation, office moving, packing, loading and local transport support in Kochadai, Madurai.",
-  keywords:["Kochadai packers and movers", "Kochadai house shifting", "Kochadai apartment shifting", "Kochadai office shifting", "Kochadai furniture shifting", "Kochadai local transport"],
+  description:"Looking for a packers and mover in Kochadai? VVV Packers and Movers provides house shifting, apartment relocation, office moving, packing, loading and local transport support in Kochadai, Madurai.",
+  keywords:["Kochadai packers and movers", "Packers and mover in Kochadai", "Kochadai house shifting", "Kochadai apartment shifting", "Kochadai office shifting", "Kochadai furniture shifting", "Kochadai local transport"],
   alternates:{canonical:"/locations/kochadai"},
 };
 
@@ -18,7 +18,7 @@ const services = [
 
 export default function KochadaiPage() {
   return <><Header/><main>
-    <section className="page-hero image-banner loading-banner"><div className="container"><div className="breadcrumbs"><Link href="/">Home</Link> / <Link href="/locations">Locations</Link> / Kochadai</div><div className="eyebrow">Local Madurai coverage</div><h1>Kochadai packers and movers for every type of move.</h1><p>VVV Packers and Movers discusses local relocation services from Kochadai for homes, apartments, offices, shops, warehouses and long-distance destinations.</p></div></section>
+    <section className="page-hero image-banner loading-banner"><div className="container"><div className="breadcrumbs"><Link href="/">Home</Link> / <Link href="/locations">Locations</Link> / Kochadai</div><div className="eyebrow">Local Madurai coverage</div><h1>Kochadai packers and movers for every type of move.</h1><p>If you are searching for a packers and mover in Kochadai, VVV Packers and Movers discusses local relocation services for homes, apartments, offices, shops, warehouses and long-distance destinations.</p></div></section>
     <section><div className="container"><div className="section-intro"><div className="eyebrow">Kochadai moving services</div><h2>Plan the move around your property and access.</h2><p>Share your pickup street, floor, lift availability, parking access, destination and preferred move date. This helps us discuss suitable packing, loading, transportation and unloading support.</p></div><div className="category-grid">{services.map(([title,text]) => <article className="category-card" key={title}><h3>{title}</h3><p>{text}</p><Link className="text-link" href={`/contact?pickup=Kochadai&service=${encodeURIComponent(title)}`}>Request a Kochadai quote →</Link></article>)}</div></div></section>
     <section className="services"><div className="container content-callout"><div><h3>Moving from Kochadai to another Madurai area or city?</h3><p>We discuss moves from Kochadai to Anna Nagar, KK Nagar, Mattuthavani, Kalavasal, Othakadai, Thirunagar and other Madurai areas, as well as Tamil Nadu, Kerala, Karnataka and interstate destinations. Visit our location directory to choose your route.</p></div><Link className="btn" href="/locations">Browse destinations</Link></div></section>
     <CTA/>

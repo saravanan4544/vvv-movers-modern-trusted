@@ -33,7 +33,7 @@ main>section{padding-block:clamp(64px,7vw,105px)}main>section.cta{padding-block:
 
 /* Footer date and customer-review carousel */
 /* Floating Google review button */
-.floating-review{position:fixed;right:20px;bottom:178px;z-index:10;display:block;width:176px;height:65px;border:2px solid #fff;border-radius:15px;background:#fff url('/google-review-icon.svg') center/170px 63px no-repeat;color:transparent;font-size:0;line-height:1;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s,box-shadow .2s}.floating-review:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 12px 28px rgba(0,0,0,.3)}@media(max-width:550px){.floating-review{right:14px;bottom:160px;width:154px;height:57px;background-size:148px 55px}}
+@keyframes review-badge-attention{0%,72%,100%{transform:translateY(0) scale(1)}78%{transform:translateY(-4px) scale(1.025)}84%{transform:translateY(0) scale(1)}90%{transform:translateY(-2px) scale(1.012)}}.floating-review{position:fixed;right:20px;bottom:178px;z-index:10;display:block;width:176px;height:65px;border:2px solid #fff;border-radius:15px;background:#fff url('/google-review-icon.svg') center/170px 63px no-repeat;color:transparent;font-size:0;line-height:1;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .2s,box-shadow .2s;animation:review-badge-attention 4.6s ease-in-out infinite}.floating-review:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 12px 28px rgba(0,0,0,.3);animation-play-state:paused}@media(prefers-reduced-motion:reduce){.floating-review{animation:none}}@media(max-width:550px){.floating-review{right:14px;bottom:160px;width:154px;height:57px;background-size:148px 55px}}
 
 /* Consistent section rhythm and customer-review carousel */
 main>section{padding-block:clamp(48px,5vw,76px)!important}

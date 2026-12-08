@@ -3,7 +3,7 @@ import "../styles.css";
 import { seoKeywords } from "../lib/seo-keywords";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://vvvpackersandmovers.vercel.app"),
+  metadataBase: new URL("https://vvv-packers-movers.vercel.app"),
   title: { default: "VVV Packers and Movers Madurai", template: "%s | VVV Packers and Movers" },
   description: "Reliable house shifting, apartment relocation, office moving, packing, loading and transport from Madurai across Tamil Nadu and India.",
   keywords: seoKeywords,
@@ -19,7 +19,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   const businessSchema = {
     "@context":"https://schema.org", "@type":"MovingCompany", name:"VVV Packers and Movers",
     description:"Packers and movers in Madurai for house shifting, apartment relocation, office moving, commercial shifting, packing, loading, transport and interstate moves.",
-    image:"https://vvvpackersandmovers.vercel.app/vvv-packing-banner.png", logo:"https://vvvpackersandmovers.vercel.app/vvv-packers-logo.jpeg", url:"https://vvvpackersandmovers.vercel.app", telephone:"+91-9092438897", email:"vvvpackersandmovers@gmail.com",
+    image:"https://vvv-packers-movers.vercel.app/vvv-packing-banner.png", logo:"https://vvv-packers-movers.vercel.app/vvv-packers-logo.jpeg", url:"https://vvv-packers-movers.vercel.app", telephone:"+91-9092438897", email:"vvvpackersandmovers@gmail.com",
     address:{"@type":"PostalAddress",streetAddress:"28 Krishna Garden, NMS Street, Angalaeswari Nagar, Kochadai",addressLocality:"Madurai",addressRegion:"Tamil Nadu",postalCode:"625016",addressCountry:"IN"},
     areaServed:["Kochadai", "Madurai", "Tamil Nadu", "India"], priceRange:"₹₹", sameAs:["https://wa.me/919092438897"],
     hasOfferCatalog:{"@type":"OfferCatalog",name:"Moving and relocation services",itemListElement:[

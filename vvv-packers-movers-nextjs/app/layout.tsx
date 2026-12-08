@@ -1,0 +1,34 @@
+import type { Metadata } from "next";
+import "../styles.css";
+import { seoKeywords } from "../lib/seo-keywords";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://www.vvvpackersandmovers.in"),
+  title: { default: "VVV Packers and Movers Madurai", template: "%s | VVV Packers and Movers" },
+  description: "Reliable house shifting, apartment relocation, office moving, packing, loading and transport from Madurai across Tamil Nadu and India.",
+  keywords: seoKeywords,
+  applicationName: "VVV Packers and Movers",
+  category: "Moving company",
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
+  openGraph: { type: "website", locale: "en_IN", url: "/", siteName: "VVV Packers and Movers", title: "VVV Packers and Movers | House & Office Shifting in Madurai", description: "Safe, professional packing and moving services from Madurai across Tamil Nadu and India.", images: [{ url: "/vvv-packing-banner.png", width: 1792, height: 1024, alt: "VVV Packers and Movers professional packing service" }] },
+  twitter: { card: "summary_large_image", title: "VVV Packers and Movers Madurai", description: "House shifting, apartment relocation, office moving and transport services.", images: ["/vvv-packing-banner.png"] },
+  icons: { icon: "/vvv-packers-logo.jpeg", apple: "/vvv-packers-logo.jpeg" },
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const businessSchema = {
+    "@context":"https://schema.org", "@type":"MovingCompany", name:"VVV Packers and Movers",
+    description:"Packers and movers in Madurai for house shifting, apartment relocation, office moving, commercial shifting, packing, loading, transport and interstate moves.",
+    image:"https://www.vvvpackersandmovers.in/vvv-packing-banner.png", logo:"https://www.vvvpackersandmovers.in/vvv-packers-logo.jpeg", url:"https://www.vvvpackersandmovers.in", telephone:"+91-9092438897", email:"vvvpackersandmovers@gmail.com",
+    address:{"@type":"PostalAddress",streetAddress:"28 Krishna Garden, NMS Street, Angalaeswari Nagar, Kochadai",addressLocality:"Madurai",addressRegion:"Tamil Nadu",postalCode:"625016",addressCountry:"IN"},
+    areaServed:["Kochadai", "Madurai", "Tamil Nadu", "India"], priceRange:"₹₹", sameAs:["https://wa.me/919092438897"],
+    hasOfferCatalog:{"@type":"OfferCatalog",name:"Moving and relocation services",itemListElement:[
+      {"@type":"Offer",itemOffered:{"@type":"Service",name:"House and apartment shifting"}},
+      {"@type":"Offer",itemOffered:{"@type":"Service",name:"Office and company relocation"}},
+      {"@type":"Offer",itemOffered:{"@type":"Service",name:"Packing, loading and unloading"}},
+      {"@type":"Offer",itemOffered:{"@type":"Service",name:"Warehouse and commercial shifting"}},
+      {"@type":"Offer",itemOffered:{"@type":"Service",name:"Local and interstate moving"}}
+    ]}
+  };
+  return <html lang="en"><body><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema)}}/>{children}<a className="floating-contact" href="tel:+919092438897" aria-label="Call VVV Packers and Movers">☎</a></body></html>;
+}

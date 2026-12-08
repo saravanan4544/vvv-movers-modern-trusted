@@ -294,7 +294,7 @@ export function CTA() {
           <div className="section-intro">
             <div className="eyebrow">Popular moving searches</div>
             <h2>Packers and movers in Madurai for every type of move.</h2>
-            <p>Searching for the best packers and mover in Madurai, a packer and mover in Madurai, a packers and mover in Kochadai, or house shifting support? Explore the service most relevant to your move and request a free quote when you are ready.</p>
+            <p>Searching for packers and movers in Madurai, the best packers and mover in Madurai, packers and movers in Kochadai, or house shifting support? Explore the service most relevant to your move and request a free quote when you are ready.</p>
           </div>
           <div className="search-links-grid">
             <Link href="/best-packers-movers-madurai"><strong>Best packers and mover in Madurai</strong><span>Plan your household, apartment or office relocation.</span></Link>
@@ -303,6 +303,7 @@ export function CTA() {
             <Link href="/services"><strong>Packer and mover near me</strong><span>View local, intercity and commercial moving services.</span></Link>
             <Link href="/best-packers-movers-madurai"><strong>Packer and mover in Madurai</strong><span>Find practical household and office relocation support.</span></Link>
             <Link href="/locations/tamil-nadu/madurai/kochadai"><strong>Packers and mover in Kochadai</strong><span>Explore moving support from Kochadai, Madurai.</span></Link>
+            <Link href="/locations/tamil-nadu/madurai/kochadai"><strong>Best packers in Kochadai</strong><span>View local household, apartment and office moving support.</span></Link>
           </div>
         </div>
       </section>

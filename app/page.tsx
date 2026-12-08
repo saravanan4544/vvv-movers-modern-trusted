@@ -3,7 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { Header, Footer, CTA, LocationGrid } from "../components/site";
 
-export const metadata: Metadata={alternates:{canonical:"/"},title:"Best Packers and Movers in Madurai | VVV Packers & Movers",description:"Looking for the best packers and mover in Madurai, a reliable packer and mover in Madurai, or a packers and mover in Kochadai? Get help with house shifting, office relocation, packing, loading and transport."};
+export const metadata: Metadata={alternates:{canonical:"/"},title:"Packers and Movers in Madurai | VVV Packers & Movers",description:"Looking for packers and movers in Madurai, the best packers and mover in Madurai, or reliable house shifting and office relocation? VVV Packers and Movers helps with packing, loading, transport and unloading.",keywords:["Packers and movers in Madurai","Best packers and mover in Madurai","Packers and movers in Kochadai","Best packers in Kochadai"]};
 
 export default function HomePage() {
   return <><Header/><main>

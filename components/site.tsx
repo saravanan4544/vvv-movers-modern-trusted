@@ -289,6 +289,21 @@ export function CTA() {
     "https://www.google.com/maps/search/?api=1&query=VVV%20Packers%20and%20Movers%2C%2028%20Krishna%20Garden%2C%20Kochadai%2C%20Madurai%20625016";
   return (
     <>
+      <section className="search-links-section">
+        <div className="container">
+          <div className="section-intro">
+            <div className="eyebrow">Popular moving searches</div>
+            <h2>Packers and movers in Madurai for every type of move.</h2>
+            <p>Searching for the best packers and movers in Madurai, a packer and mover near me, or house shifting support? Explore the service most relevant to your move and request a free quote when you are ready.</p>
+          </div>
+          <div className="search-links-grid">
+            <Link href="/best-packers-movers-madurai"><strong>Best packers and movers in Madurai</strong><span>Plan your household, apartment or office relocation.</span></Link>
+            <Link href="/locations/tamil-nadu/madurai"><strong>Packers and movers near me</strong><span>Explore Madurai locations and nearby moving support.</span></Link>
+            <Link href="/madurai-moving-services/house-shifting"><strong>House shifting in Madurai</strong><span>Discuss packing, loading, transport and unloading.</span></Link>
+            <Link href="/services"><strong>Packer and mover near me</strong><span>View local, intercity and commercial moving services.</span></Link>
+          </div>
+        </div>
+      </section>
       <section className="reviews-section">
         <div className="container reviews-layout">
           <div className="reviews-copy">
